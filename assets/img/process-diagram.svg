@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420" fill="none" role="img" aria-label="Six step project delivery process">
+
+<defs>
+  <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+    <stop offset="0" stop-color="#061632"/>
+    <stop offset="1" stop-color="#0e3b7a"/>
+  </linearGradient>
+  <linearGradient id="blue" x1="0" x2="1" y1="0" y2="1">
+    <stop offset="0" stop-color="#1b8cff"/>
+    <stop offset="1" stop-color="#38e5ff"/>
+  </linearGradient>
+  <linearGradient id="soft" x1="0" x2="1" y1="0" y2="1">
+    <stop offset="0" stop-color="#eff8ff"/>
+    <stop offset="1" stop-color="#ffffff"/>
+  </linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+    <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#061632" flood-opacity=".2"/>
+  </filter>
+  <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="8" result="blur"/>
+    <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.12 0 0 0 0 0.55 0 0 0 0 1 0 0 0 .45 0"/>
+    <feBlend in="SourceGraphic"/>
+  </filter>
+</defs>
+
+<rect width="920" height="420" rx="32" fill="#F6F8FC"/>
+<rect x="58" y="90" width="804" height="220" rx="34" fill="#fff" filter="url(#shadow)"/>
+<path d="M150 210H770" stroke="#DCEAF7" stroke-width="6" stroke-linecap="round"/>
+<g font-family="Inter,Arial" text-anchor="middle">
+<circle cx="150" cy="210" r="34" fill="url(#blue)"/><text x="150" y="216" fill="#fff" font-size="18" font-weight="900">1</text><text x="150" y="278" fill="#102039" font-size="14" font-weight="800">Discover</text>
+<circle cx="274" cy="210" r="34" fill="#061632"/><text x="274" y="216" fill="#fff" font-size="18" font-weight="900">2</text><text x="274" y="278" fill="#102039" font-size="14" font-weight="800">Roadmap</text>
+<circle cx="398" cy="210" r="34" fill="url(#blue)"/><text x="398" y="216" fill="#fff" font-size="18" font-weight="900">3</text><text x="398" y="278" fill="#102039" font-size="14" font-weight="800">UX + Scope</text>
+<circle cx="522" cy="210" r="34" fill="#061632"/><text x="522" y="216" fill="#fff" font-size="18" font-weight="900">4</text><text x="522" y="278" fill="#102039" font-size="14" font-weight="800">Build</text>
+<circle cx="646" cy="210" r="34" fill="url(#blue)"/><text x="646" y="216" fill="#fff" font-size="18" font-weight="900">5</text><text x="646" y="278" fill="#102039" font-size="14" font-weight="800">Integrate</text>
+<circle cx="770" cy="210" r="34" fill="#061632"/><text x="770" y="216" fill="#fff" font-size="18" font-weight="900">6</text><text x="770" y="278" fill="#102039" font-size="14" font-weight="800">Support</text>
+</g>
+</svg>
